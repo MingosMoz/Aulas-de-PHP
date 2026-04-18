@@ -1,0 +1,12 @@
+{
+  "name": "programwithgio/app",
+  "description": "Projeto institucional em PHP com Docker e Nginx",
+  "type": "project",
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/App/"
+    }
+  }
+}
+

@@ -1,0 +1,5 @@
+*.sock
+storage/
+vendor/
+.env
+node_modules/

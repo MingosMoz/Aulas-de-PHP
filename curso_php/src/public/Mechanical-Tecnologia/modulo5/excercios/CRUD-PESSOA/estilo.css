@@ -1,0 +1,25 @@
+*{
+    padding:0px;
+    margin: 0px;
+    font-size: arial;
+}
+
+label, input{
+    display: block;
+    line-height: 30px;
+    height: 30px;
+    outline: none;
+    font-size: 13pt;
+    width: 100%;
+}
+
+form{
+    width: 330px;
+    background-color: rgba(0, 0, 0, .2);
+    padding: 20px;
+    margin: 30px;
+}
+
+input[type="submit"]{
+    margin-top: 10px;
+}

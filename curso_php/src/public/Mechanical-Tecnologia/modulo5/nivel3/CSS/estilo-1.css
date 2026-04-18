@@ -1,0 +1,224 @@
+/*Reset*/
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/*Estilização de elementos*/
+
+body{
+	font-family: 'Segoe UI', Tahoma, sans-serif;
+	line-height: 1.7em;
+}
+
+ul{
+	list-style: none;
+	color: #333;
+
+}
+
+a{
+	text-decoration: none;
+	color: #333;
+	font-weight: bold;
+}
+
+img{
+	display: block;
+	width: 100%;
+}
+
+/*Classes utilitarios*/
+
+.container{
+	margin: 0 auto;
+	max-width: 1200px;
+}
+
+.icon{
+	color: #1B4B9F;
+	font-size: 25px;
+}
+
+#banner-principal h3{
+	width: 40px;
+	height: 40px;
+	margin-left: 85px;
+}
+
+.clr{
+	clear: both;
+}
+
+.overlay{
+	width: 100%;
+	height: 100%;
+	background: rgba(83, 90, 102, 0.8);
+}
+
+.btn{
+	background: red;
+	border: none;
+	color: #fff;
+	padding: 10px;
+	width: 150px;
+}
+
+
+/*NAVBAR*/
+#navbar{
+	background-color: #fff;
+	color: #fff;
+	height: 40px;
+	padding: 20px;
+}
+
+#navbar-1{
+	background-color: #37d96b;
+	color: #fff;
+	overflow: auto;
+	padding: 15px;	
+}
+
+
+#navbar-1 .actions{
+	float: right;
+}
+
+#navbar-1 .actions button{
+	margin-left: 10px;
+
+}
+
+#navbar-1 .actions button{
+	display: inline-block;
+	font-size: 15px;
+	color: #37d96b;
+	background: #fff;
+	padding: 10px 20px;
+	cursor: pointer;
+}
+
+
+
+#navbar-1 a{
+	color: #fff;
+	float: left;
+}
+
+#navbar .logo{
+	float: left;
+	padding-top: 20px;
+}
+
+#navbar a{
+	color: #333;
+}
+
+#navbar ul{
+	float: right;
+	color: #333;
+}
+
+#navbar ul li{
+	float: left;
+	color: #333;
+}
+
+#navbar ul	li a{
+	color: #333;
+	padding: 20px;
+	display: block;
+}
+
+#navbar	ul li a:hover,
+#navbar	ul li a.active{
+	color: #33ff74;
+}
+
+.search-container form {
+    display: flex;
+    align-items: center;
+    padding-top: 18px;
+}
+
+.search-container input[type="text"] {
+    padding: 8px;
+    margin-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 150px; /* Tamanho pequeno */
+    font-size: 14px;
+}
+
+.search-container button {
+    padding: 7px 11px;
+    margin-left: 5px;
+    background-color: #fff;
+    border-color: #a0a0a0;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    float: right;
+}
+
+.search-container button:hover {
+    background-color: #0056b3;
+}
+
+
+#banner{     
+	background: url('../img/servicos.jpg') no-repeat center/cover;
+  	width: 100%;
+	height: 900px;
+    text-align: center;
+}
+
+#banner img{
+	opacity: 0.7;	
+}
+
+
+#banner-overlay {
+	width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+#banner .banner-content h1{
+            font-size: 60px;
+            margin-bottom: 3px;
+            padding: 70px;
+            line-height: 1.2em;
+            color: white;
+        }
+#banner p {
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 18px;
+            line-height: 1.6;
+            color: white;
+        }
+#banner .btn {
+            background-color: #00cc99;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            margin-top: 20px;
+            text-decoration: none;
+            display: inline-block;
+        }
+#banner .button {
+            background-color: #fff;
+            color: black;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            margin-top: 20px;
+            text-decoration: none;
+            display: inline-block;
+        }

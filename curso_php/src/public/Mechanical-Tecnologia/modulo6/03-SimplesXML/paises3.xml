@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pais>
+    <nome>Brazil</nome>
+    <idioma>Portugues</idioma>
+    <capital>Brasilia</capital>
+    <moeda>Real (R$)</moeda>
+    <prefixo>+55</prefixo>
+    <geografia>
+        <clima>Verao</clima>
+        <costa>7367 Km</costa>
+        <pico>Neblina (3014 m)</pico>
+    </geografia>
+    <estados>
+        <nome>Rio Grande</nome>
+        <nome>Sao Paulo</nome>
+        <nome>Minas Gerais</nome>
+        <nome>Rio de Janeiro</nome>
+        <nome>Parana</nome>
+        <nome>Mato Grosso</nome>
+    </estados>
+</pais>

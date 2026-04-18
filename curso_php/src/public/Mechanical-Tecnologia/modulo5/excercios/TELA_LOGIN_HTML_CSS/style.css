@@ -1,0 +1,62 @@
+/* Estilo base do body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: linear-gradient(45deg, cyan, darkblue);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 0;
+  margin: 0;
+  overflow-y: hidden;
+}
+
+/* Estilo do formulário de login */
+.container {
+  background-color: rgba(0, 0, 39, 0.9);
+  padding: 60px;
+  border-radius: 15px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  margin: 40px 0;
+}
+
+/* Estilo dos inputs e botões genéricos */
+input {
+  padding: 15px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.inputSubmit {
+  background-color: dodgerblue;
+  border: none;
+  padding: 15px;
+  width: 100%;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.inputSubmit:hover {
+  background-color: deepskyblue;
+}
+
+/* Alinhamento interno do formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch; /* Garante que todos os filhos ocupem 100% */
+  gap: 20px;
+}

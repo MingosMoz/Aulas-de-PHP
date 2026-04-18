@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pais>
+    <nome>Brazil </nome>
+    <idioma>Portugues</idioma>
+    <capital>Brasilia </capital>
+    <moeda>Metical (MT)</moeda>
+    <prefixo> +55 </prefixo>
+    <geografia>
+        <clima>Verao</clima>
+        <costa>7367 Km </costa>
+        <pico> Neblina (3014 m) </pico>
+    </geografia>
+<Presidente>Venancio Mondlane</Presidente><Presidente>Venancio Mondlane</Presidente><Presidente>Venancio Mondlane</Presidente></pais>

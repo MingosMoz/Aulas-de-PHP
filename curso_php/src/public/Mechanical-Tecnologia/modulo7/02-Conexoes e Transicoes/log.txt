@@ -1,0 +1,11 @@
+2025-12-12 11:26:49 - SELECT max(id) as max FROM produto
+2025-12-12 11:26:49 - INSERT INTO produto (id, descricao, estoque, preco_custo,
+                        preco_venda, codigo_barras, data_cadastro, origem)
+                    VALUES ('17',
+                        'cafe torrado',
+                        '100',
+                        '7.5',
+                        '10',
+                        '1234567890123',
+                        '2025-12-12',
+                        'N')

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pais>
+    <nome> Brasil </nome>
+    <idioma> Português </idioma>
+    <capital>Braísilia</capital>
+    <moeda>Metical (MT)</moeda>
+    <prefixo> +55 </prefixo>
+    <geografia>
+        <clima>Verão</clima>
+        <costa> 7367 km </costa>
+        <pico> Neblina (3014 m) </pico>
+    </geografia>
+    <estados>
+        <nome> Rio Grande </nome>
+        <nome> São Paulo </nome>
+        <nome> Minas Gerais </nome>
+        <nome> Rio de Janeiro </nome>
+        <nome> Paraná </nome>
+        <nome> Mato Grosso </nome>
+    </estados>
+</pais>
